@@ -1,0 +1,235 @@
+{
+  "main": {
+    "id": "a252552772193a99",
+    "type": "split",
+    "children": [
+      {
+        "id": "70483a687748df32",
+        "type": "tabs",
+        "dimension": 50,
+        "children": [
+          {
+            "id": "09ab4815d70b6da8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Lista 3.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Lista 3"
+            }
+          },
+          {
+            "id": "5fb5770e95f02647",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RegEx - Dicionário.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "RegEx - Dicionário"
+            }
+          },
+          {
+            "id": "3531d06cfa91bac9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Introdução.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Introdução"
+            }
+          }
+        ],
+        "currentTab": 2
+      },
+      {
+        "id": "6c734934514861cc",
+        "type": "tabs",
+        "dimension": 50,
+        "children": [
+          {
+            "id": "703773fd0345e38b",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Visualização em gráfico"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "6ee615817b5f77ce",
+    "type": "split",
+    "children": [
+      {
+        "id": "a572f94f32f60bf5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "74516e4b90a01376",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de arquivos"
+            }
+          },
+          {
+            "id": "68b5b5b54a3c64aa",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Procurar"
+            }
+          },
+          {
+            "id": "faf748b2f23b6373",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "70842f124d09f4fe",
+    "type": "split",
+    "children": [
+      {
+        "id": "739093638b76a738",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5313bb2b7e65c223",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Introdução.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Links inversos para Introdução"
+            }
+          },
+          {
+            "id": "d9da31b7d5b34da9",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Introdução.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Links de saída para Introdução"
+            }
+          },
+          {
+            "id": "1cfb444896d43e4e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "5681c5eb13af40db",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Introdução.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Sumário de Introdução"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Criar nova base": false,
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false
+    }
+  },
+  "active": "3531d06cfa91bac9",
+  "lastOpenFiles": [
+    "Regex Python.md",
+    "Estudar hj.md",
+    "rascunho para o resumo.md",
+    "RegEx - Expressão Regular.md",
+    "RegEx - Dicionário.md",
+    "Lista 3.md",
+    "Lista 1.md",
+    "Lista 2.md",
+    "Resumo gepeto.md",
+    "Introdução.md",
+    "Captura de Tela 2025-08-13 às 15.58.37.png",
+    "Captura de Tela 2025-08-13 às 15.57.40.png",
+    "Sem título"
+  ]
+}
